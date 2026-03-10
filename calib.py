@@ -7,7 +7,7 @@ import glob
 # ===============================
 
 # iç köşe sayısı (satranç tahtası)
-CHECKERBOARD = (9,6)
+CHECKERBOARD = (10,9)
 
 # köşe tespiti için kalite ayarı
 criteria = (cv2.TERM_CRITERIA_EPS +
